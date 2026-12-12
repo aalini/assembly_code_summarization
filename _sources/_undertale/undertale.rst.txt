@@ -1,0 +1,19 @@
+﻿undertale
+==========
+
+.. automodule:: undertale
+
+   
+.. rubric:: Modules
+
+.. autosummary::
+   :toctree:
+   :recursive:
+
+   exceptions
+   logging
+   models
+   parsers
+   pipeline
+   schema
+   utils

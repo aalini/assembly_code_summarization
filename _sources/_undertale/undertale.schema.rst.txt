@@ -1,0 +1,30 @@
+schema
+======
+
+.. automodule:: undertale.schema
+
+   
+   .. rubric:: Functions
+
+   .. autosummary::
+   
+      validate_dataset
+   
+   .. rubric:: Classes
+
+   .. autosummary::
+   
+      BinaryDataset
+      BinaryDatasetWithSource
+      Dataset
+      DisassembledFunctionDataset
+      DisassembledFunctionDatasetWithSource
+      FunctionDataset
+      FunctionDatasetWithSource
+      GeneratedSummarizedDataset
+      SourceDataset
+      SummarizedDataset
+      TokenizedClassificationDataset
+      TokenizedDataset
+      TokenizedSummarizationDataset
+   

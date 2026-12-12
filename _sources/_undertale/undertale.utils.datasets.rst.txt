@@ -1,0 +1,22 @@
+datasets
+========
+
+.. automodule:: undertale.utils.datasets
+
+   
+.. rubric:: Modules
+
+.. autosummary::
+   :toctree:
+   :recursive:
+
+   cast
+   drop
+   exclude
+   filter
+   merge
+   rename
+   repartition
+   shell
+   shuffle
+   split

@@ -1,0 +1,23 @@
+dask
+====
+
+.. automodule:: undertale.pipeline.dask
+
+   
+   .. rubric:: Functions
+
+   .. autosummary::
+   
+      Client
+      Cluster
+      fanout
+      flush
+      merge
+      read_directory
+   
+   .. rubric:: Classes
+
+   .. autosummary::
+   
+      SetupLoggingPlugin
+   

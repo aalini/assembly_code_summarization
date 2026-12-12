@@ -1,0 +1,21 @@
+models
+======
+
+.. automodule:: undertale.models
+
+   
+.. rubric:: Modules
+
+.. autosummary::
+   :toctree:
+   :recursive:
+
+   classification
+   configuration
+   custom
+   dataset
+   maskedlm
+   summarization
+   tokenizer
+   transformer
+   tuning

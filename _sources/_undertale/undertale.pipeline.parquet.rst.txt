@@ -1,0 +1,28 @@
+parquet
+=======
+
+.. automodule:: undertale.pipeline.parquet
+
+   
+   .. rubric:: Functions
+
+   .. autosummary::
+   
+      modify_parquet
+   
+   .. rubric:: Classes
+
+   .. autosummary::
+   
+      Cast
+      Deduplicate
+      Drop
+      Exclude
+      Filter
+      HashColumn
+      Keep
+      ParquetOperation
+      Rename
+      Repartition
+      Shuffle
+   
