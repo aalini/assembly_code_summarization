@@ -11,9 +11,7 @@ large language models to summarize assembly and disassembly in natural language.
 ## Andrew Alini's Contribution
 
 **Andrew Alini was responsible for summarization training and the associated
-code.** His original contribution is recorded in the
-[sequence summarization model commit][summarization-contribution], which also
-credits co-author Alex Interrante-Grant.
+code.**
 
 The summarization implementation and its supporting entry points and
 documentation are linked below.
@@ -29,16 +27,7 @@ documentation are linked below.
 | [Dataset loading](undertale/models/dataset.py) | Provides shared dataset loading and the data module used by summarization training. |
 | [Summarization usage guide](docs/usage/modeling/summarization.rst) | Documents data preparation, training, inference, and evaluation. |
 
-## Provenance
-
-This repository imports a source snapshot of [undertale-re/undertale][upstream]
-at commit [`b290eea56964b99da49259c70fb2360f028bad7d`][source-commit]. The
-original [MIT license](LICENSE.txt) and project notices are retained. The
-upstream history is available through the source and contribution links above.
-
 [upstream]: https://github.com/undertale-re/undertale
-[source-commit]: https://github.com/undertale-re/undertale/commit/b290eea56964b99da49259c70fb2360f028bad7d
-[summarization-contribution]: https://github.com/undertale-re/undertale/commit/7991c9d0fcc5b5cf30205a3abe7e56e3843d03f5
 
 ## Description
 
