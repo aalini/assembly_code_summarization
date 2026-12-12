@@ -49,7 +49,7 @@ conda activate undertale
 ## Usage
 
 For more details on available scripts and usage information, see the ``Usage``
-section of the documentation.
+section of the documentation (Docs folder).
 
 ### Disclaimer
 
