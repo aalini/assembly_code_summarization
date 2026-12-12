@@ -6,7 +6,9 @@
 [![license-image]][mitll]
 
 
-## Andrew Alini's Contribution
+## Assembly Code Understanding Project
+Source Repo: https://github.com/undertale-re/undertale
+
 
 **Andrew Alini was responsible for summarization training and the associated
 code.**
