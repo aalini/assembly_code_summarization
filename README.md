@@ -49,11 +49,6 @@ conda activate undertale
 For more details on available scripts and usage information, see the ``Usage``
 section of the documentation.
 
-## Contributing
-
-Pull requests and issues are more than welcome. Please review the
-``Development`` section of the documentation prior to contributing.
-
 ### Disclaimer
 
 DISTRIBUTION STATEMENT A. Approved for public release: distribution unlimited.
